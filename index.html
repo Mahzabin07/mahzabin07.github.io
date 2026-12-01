@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mahzabin Ishrat | Electrical &amp; Electronic Engineer</title>
+<meta name="description" content="Mahzabin Ishrat, Electrical and Electronic Engineering graduate from the Islamic University of Technology (IUT). Interested in renewable energy, smart-grid security, communication systems and machine learning.">
+<meta property="og:title" content="Mahzabin Ishrat | Electrical &amp; Electronic Engineer">
+<meta property="og:description" content="EEE graduate from IUT. Research on graph neural networks for microgrid security, power systems and communication.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #0B2545;
+    --navy-2: #13315C;
+    --blue: #1D6FD8;
+    --blue-soft: #E8F1FC;
+    --amber: #F4B33E;
+    --amber-soft: #FEF4E1;
+    --teal: #0E9384;
+    --teal-soft: #E1F5F2;
+    --bg: #F4F7FB;
+    --card: #FFFFFF;
+    --ink: #1A2433;
+    --muted: #5B6777;
+    --line: #E2E8F0;
+
+    --head: "Manrope", system-ui, sans-serif;
+    --body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+    --radius: 14px;
+    --shadow: 0 1px 2px rgba(11, 37, 69, .06), 0 4px 16px rgba(11, 37, 69, .06);
+    --max: 1120px;
+  }
+  *, *::before, *::after { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; font-family: var(--body); color: var(--ink); background: var(--bg); line-height: 1.65; font-size: 16.5px; -webkit-font-smoothing: antialiased; }
+  h1, h2, h3, h4 { font-family: var(--head); line-height: 1.25; margin: 0; letter-spacing: -0.01em; }
+  a { color: var(--blue); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  :focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; border-radius: 4px; }
+  img { max-width: 100%; display: block; }
+  .container { max-width: var(--max); margin: 0 auto; padding: 0 1.5rem; }
+  .i { width: 1.15em; height: 1.15em; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: none; }
+  .i.fill { fill: currentColor; stroke: none; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* ---------- Top bar ---------- */
+  .topbar { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+  .topbar .container { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 1rem; }
+  .brand { display: flex; align-items: center; gap: .7rem; color: var(--navy); font-family: var(--head); font-weight: 800; font-size: 1.1rem; }
+  .brand:hover { text-decoration: none; }
+  .avatar { border-radius: 50%; background: var(--navy); color: #fff; display: grid; place-items: center; font-family: var(--head); font-weight: 700; position: relative; overflow: hidden; flex: none; }
+  .avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .brand .avatar { width: 38px; height: 38px; font-size: .85rem; }
+  .menu { display: flex; gap: .25rem; list-style: none; margin: 0; padding: 0; }
+  .menu a { display: block; padding: .5rem .8rem; border-radius: 8px; color: var(--muted); font-weight: 500; font-size: .95rem; }
+  .menu a:hover { color: var(--navy); background: var(--bg); text-decoration: none; }
+  .menu a[aria-current="page"] { color: var(--blue); background: var(--blue-soft); }
+  .menu-btn { display: none; background: none; border: 1px solid var(--line); border-radius: 10px; padding: .5rem; color: var(--navy); cursor: pointer; }
+  .menu-btn .i { width: 22px; height: 22px; }
+
+  /* ---------- Hero (home) and page banners ---------- */
+  .hero, .banner {
+    background-color: var(--navy);
+    background-image: radial-gradient(rgba(255,255,255,.07) 1px, transparent 1px);
+    background-size: 22px 22px;
+    color: #fff;
+  }
+  .hero .container { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3rem; align-items: center; padding-top: 4.5rem; padding-bottom: 4.5rem; }
+  .hello { color: var(--amber); font-weight: 600; font-size: 1.05rem; margin: 0 0 .4rem; }
+  .hero h1 { font-size: clamp(2.4rem, 5.5vw, 3.6rem); font-weight: 800; letter-spacing: -0.025em; }
+  .role { font-size: 1.15rem; color: #C9D8EE; margin: .8rem 0 1.6rem; max-width: 34rem; }
+  .btns { display: flex; flex-wrap: wrap; gap: .65rem; }
+  .btn { display: inline-flex; align-items: center; gap: .5rem; padding: .7rem 1.15rem; border-radius: 10px; font-weight: 600; font-size: .95rem; border: 1px solid transparent; cursor: pointer; }
+  .btn:hover { text-decoration: none; }
+  .btn-amber { background: var(--amber); color: var(--navy); }
+  .btn-amber:hover { background: #F7C25E; }
+  .btn-ghost { border-color: rgba(255,255,255,.3); color: #fff; }
+  .btn-ghost:hover { background: rgba(255,255,255,.1); }
+  .btn-outline { border-color: var(--line); color: var(--navy); background: #fff; }
+  .btn-outline:hover { border-color: var(--blue); color: var(--blue); }
+  .hero-photo { justify-self: center; position: relative; }
+  .hero-photo .avatar { width: min(290px, 60vw); aspect-ratio: 1; height: auto; font-size: 4.5rem; background: var(--navy-2); border: 6px solid rgba(255,255,255,.12); box-shadow: 0 0 0 10px rgba(244,179,62,.18); }
+  .hero-photo .tag { position: absolute; bottom: 8%; left: -6%; background: #fff; color: var(--navy); border-radius: 12px; padding: .6rem .9rem; font-weight: 600; font-size: .9rem; display: flex; align-items: center; gap: .5rem; box-shadow: var(--shadow); }
+  .hero-photo .tag .i { color: var(--teal); }
+
+  .banner .container { padding-top: 3rem; padding-bottom: 3rem; }
+  .banner h1 { font-size: clamp(2rem, 4vw, 2.6rem); font-weight: 800; }
+  .banner p { color: #C9D8EE; margin: .5rem 0 0; max-width: 42rem; font-size: 1.05rem; }
+
+  /* ---------- Layout ---------- */
+  .page[hidden] { display: none; }
+  .block { padding: 3.5rem 0 0; }
+  .block:last-child { padding-bottom: 4.5rem; }
+  .block-head { display: flex; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+  .block-head h2 { font-size: 1.6rem; color: var(--navy); }
+  .block-head p { margin: .3rem 0 0; color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+  .grid { display: grid; gap: 1.25rem; }
+  .g2 { grid-template-columns: repeat(2, 1fr); }
+  .g3 { grid-template-columns: repeat(3, 1fr); }
+  .g4 { grid-template-columns: repeat(4, 1fr); }
+  .chips { display: flex; flex-wrap: wrap; gap: .45rem; list-style: none; padding: 0; margin: 0; }
+  .chip { font-size: .85rem; padding: .28rem .7rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); color: var(--ink); }
+  .badge { display: inline-flex; align-items: center; gap: .35rem; font-size: .78rem; font-weight: 600; padding: .2rem .6rem; border-radius: 999px; background: var(--teal-soft); color: var(--teal); }
+  .badge.done { background: var(--blue-soft); color: var(--blue); }
+  .muted { color: var(--muted); }
+  .ico { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; flex: none; }
+  .ico .i { width: 22px; height: 22px; }
+  .ico.blue { background: var(--blue-soft); color: var(--blue); }
+  .ico.amber { background: var(--amber-soft); color: #B7791F; }
+  .ico.teal { background: var(--teal-soft); color: var(--teal); }
+  .ico.navy { background: #E6EBF2; color: var(--navy); }
+
+  /* ---------- Home ---------- */
+  .about { display: grid; grid-template-columns: 1.5fr 1fr; gap: 1.5rem; }
+  .about .card { padding: 1.9rem; }
+  .about h2 { font-size: 1.4rem; color: var(--navy); margin-bottom: .7rem; }
+  .about p { margin: 0 0 .9rem; }
+  .about p:last-child { margin: 0; }
+  .contact-mini { list-style: none; margin: 0; padding: 0; display: grid; gap: .9rem; }
+  .contact-mini li { display: flex; gap: .75rem; align-items: center; }
+  .contact-mini .ico { width: 38px; height: 38px; border-radius: 10px; }
+  .contact-mini .ico .i { width: 18px; height: 18px; }
+  .contact-mini small { display: block; color: var(--muted); font-size: .8rem; line-height: 1.3; }
+  .contact-mini span, .contact-mini a { font-weight: 500; overflow-wrap: anywhere; }
+
+  .stats { margin-top: 1.5rem; display: grid; grid-template-columns: repeat(4, 1fr); }
+  .stat { padding: 1.4rem 1.5rem; }
+  .stat + .stat { border-left: 1px solid var(--line); }
+  .stat b { display: block; font-family: var(--head); font-size: 1.8rem; color: var(--navy); line-height: 1.15; }
+  .stat span { color: var(--muted); font-size: .92rem; }
+
+  .interest { padding: 1.5rem; display: flex; flex-direction: column; gap: .9rem; }
+  .interest h3 { font-size: 1.08rem; color: var(--navy); }
+  .interest p { margin: 0; color: var(--muted); font-size: .95rem; }
+
+  .news { list-style: none; margin: 0; padding: .5rem 1.75rem; }
+  .news li { display: grid; grid-template-columns: 7rem 1fr; gap: 1rem; padding: 1rem 0; }
+  .news li + li { border-top: 1px dashed var(--line); }
+  .news time { font-weight: 600; color: var(--blue); font-size: .92rem; }
+
+  .explore a { display: flex; align-items: center; gap: 1rem; padding: 1.2rem 1.3rem; color: var(--ink); transition: border-color .15s, transform .15s; }
+  .explore a:hover { text-decoration: none; border-color: var(--blue); transform: translateY(-2px); }
+  .explore b { display: block; font-family: var(--head); color: var(--navy); }
+  .explore small { color: var(--muted); }
+
+  /* ---------- Timeline (education, experience) ---------- */
+  .timeline { position: relative; display: grid; gap: 1.4rem; padding-left: 2.2rem; }
+  .timeline::before { content: ""; position: absolute; left: .62rem; top: .6rem; bottom: .6rem; width: 2px; background: var(--line); }
+  .tl-item { position: relative; padding: 1.6rem 1.75rem; }
+  .tl-item::before { content: ""; position: absolute; left: -2.05rem; top: 1.9rem; width: 16px; height: 16px; border-radius: 50%; background: #fff; border: 4px solid var(--blue); }
+  .tl-item.amber::before { border-color: var(--amber); }
+  .tl-top { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; align-items: baseline; }
+  .tl-item h3 { font-size: 1.2rem; color: var(--navy); }
+  .when { font-size: .9rem; font-weight: 600; color: var(--blue); background: var(--blue-soft); padding: .15rem .65rem; border-radius: 999px; white-space: nowrap; }
+  .where { color: var(--muted); margin: .25rem 0 0; display: flex; align-items: center; gap: .4rem; flex-wrap: wrap; }
+  .tl-item p { margin: .9rem 0 0; }
+  .kpis { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: 1rem; }
+  .kpi { background: var(--amber-soft); color: #8A5A0B; font-weight: 600; font-size: .88rem; padding: .35rem .75rem; border-radius: 8px; display: inline-flex; gap: .4rem; align-items: center; }
+  .sub { font-family: var(--head); font-size: .95rem; color: var(--navy); margin: 1.2rem 0 .55rem; }
+  .todo { background: #FFF3BF; border: 1px dashed #E0A800; border-radius: 4px; padding: 0 .3rem; }
+
+  /* ---------- Research ---------- */
+  .research { padding: 1.9rem; display: grid; grid-template-columns: auto 1fr; gap: 1.25rem; }
+  .research h3 { font-size: 1.25rem; color: var(--navy); margin: .45rem 0 .25rem; }
+  .research .meta { display: flex; flex-wrap: wrap; gap: .4rem 1.1rem; color: var(--muted); font-size: .92rem; }
+  .research .meta span { display: inline-flex; align-items: center; gap: .35rem; }
+  .research p { margin: .9rem 0 1rem; }
+  .research .ico { width: 54px; height: 54px; }
+
+  /* ---------- Projects ---------- */
+  .filters { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .filters button { font: inherit; font-size: .9rem; font-weight: 500; padding: .45rem .95rem; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--muted); cursor: pointer; }
+  .filters button:hover { border-color: var(--blue); color: var(--blue); }
+  .filters button[aria-pressed="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+  .project { display: flex; flex-direction: column; overflow: hidden; }
+  .project[hidden] { display: none; }
+  .project .top { height: 6px; }
+  .project.power .top { background: var(--amber); }
+  .project.embedded .top { background: var(--blue); }
+  .project.comms .top { background: var(--teal); }
+  .project .body { padding: 1.4rem 1.4rem 1.2rem; display: flex; flex-direction: column; gap: .8rem; flex: 1; }
+  .project .head { display: flex; justify-content: space-between; align-items: center; }
+  .project .yr { font-size: .85rem; color: var(--muted); font-weight: 500; }
+  .project h3 { font-size: 1.08rem; color: var(--navy); }
+  .project p { margin: 0; color: var(--muted); font-size: .94rem; flex: 1; }
+  .project .foot { display: flex; justify-content: space-between; align-items: center; gap: .5rem; padding-top: .9rem; border-top: 1px solid var(--line); }
+  .project .foot a { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; font-size: .9rem; white-space: nowrap; }
+  .project .foot .chips { gap: .3rem; }
+  .project .foot .chip { font-size: .76rem; padding: .15rem .55rem; }
+
+  /* ---------- Achievements ---------- */
+  .award { padding: 1.4rem 1.5rem; display: flex; gap: 1.1rem; align-items: flex-start; }
+  .award h3 { font-size: 1.05rem; color: var(--navy); }
+  .award p { margin: .2rem 0 0; color: var(--muted); font-size: .93rem; }
+  .award .yr { display: inline-block; margin-top: .55rem; font-size: .82rem; font-weight: 600; color: #8A5A0B; background: var(--amber-soft); padding: .1rem .55rem; border-radius: 999px; }
+
+  /* ---------- Skills ---------- */
+  .skill { padding: 1.5rem; }
+  .skill .h { display: flex; align-items: center; gap: .8rem; margin-bottom: 1rem; }
+  .skill h3 { font-size: 1.05rem; color: var(--navy); }
+  .lang { padding: 1.5rem; display: grid; gap: 1.1rem; }
+  .lang .row { display: flex; justify-content: space-between; gap: 1rem; font-weight: 600; }
+  .lang .row span { color: var(--muted); font-weight: 500; }
+  .bar { height: 8px; background: var(--bg); border-radius: 99px; margin-top: .4rem; overflow: hidden; }
+  .bar i { display: block; height: 100%; background: var(--blue); border-radius: inherit; }
+
+  /* ---------- Contact ---------- */
+  .contact-card { padding: 1.5rem; display: flex; gap: 1rem; align-items: center; color: var(--ink); }
+  a.contact-card:hover { text-decoration: none; border-color: var(--blue); }
+  .contact-card small { display: block; color: var(--muted); font-size: .85rem; }
+  .contact-card b { font-weight: 600; overflow-wrap: anywhere; }
+  .ref { padding: 1.5rem; }
+  .ref h3 { font-size: 1.08rem; color: var(--navy); }
+  .ref p { margin: .25rem 0 0; color: var(--muted); }
+
+  footer { background: var(--navy); color: #AFC1DA; font-size: .9rem; }
+  footer .container { display: flex; justify-content: space-between; gap: 1rem; flex-wrap: wrap; padding-top: 1.6rem; padding-bottom: 1.6rem; }
+  footer a { color: #fff; }
+  .social { display: flex; gap: 1rem; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 980px) {
+    .menu-btn { display: inline-flex; }
+    .menu { display: none; position: absolute; top: 68px; left: 0; right: 0; flex-direction: column; background: #fff; border-bottom: 1px solid var(--line); padding: .75rem 1.5rem 1rem; box-shadow: var(--shadow); }
+    .menu.open { display: flex; }
+    .g4, .stats { grid-template-columns: repeat(2, 1fr); }
+    .stat:nth-child(3) { border-left: 0; }
+    .stat:nth-child(n+3) { border-top: 1px solid var(--line); }
+    .g3 { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 760px) {
+    .hero .container { grid-template-columns: 1fr; padding-top: 3rem; padding-bottom: 3.5rem; gap: 2.25rem; }
+    .hero-photo { order: -1; justify-self: start; }
+    .hero-photo .avatar { width: 150px; font-size: 2.6rem; border-width: 4px; box-shadow: 0 0 0 7px rgba(244,179,62,.18); }
+    .hero-photo .tag { display: none; }
+    .about, .g2, .g3 { grid-template-columns: 1fr; }
+    .research { grid-template-columns: 1fr; padding: 1.5rem; }
+    .news { padding: .25rem 1.25rem; }
+    .news li { grid-template-columns: 1fr; gap: .15rem; }
+    .timeline { padding-left: 1.6rem; }
+    .timeline::before { left: .4rem; }
+    .tl-item { padding: 1.35rem; }
+    .tl-item::before { left: -1.6rem; }
+  }
+  @media (max-width: 460px) {
+    .g4, .stats { grid-template-columns: 1fr; }
+    .stat + .stat { border-left: 0; border-top: 1px solid var(--line); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .explore a { transition: none; }
+    .explore a:hover { transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Icon set (Feather-style line icons) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-zap" viewBox="0 0 24 24"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14 0"/><path d="M1.4 9a16 16 0 0 1 21.2 0"/><path d="M8.5 16.1a6 6 0 0 1 7 0"/><line x1="12" y1="20" x2="12" y2="20"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></symbol>
+  <symbol id="i-network" viewBox="0 0 24 24"><circle cx="5" cy="6" r="2.5"/><circle cx="19" cy="6" r="2.5"/><circle cx="12" cy="18" r="2.5"/><circle cx="12" cy="9" r="1.5"/><line x1="7.3" y1="6.8" x2="10.6" y2="8.4"/><line x1="16.7" y1="6.8" x2="13.4" y2="8.4"/><line x1="12" y1="10.5" x2="12" y2="15.5"/><line x1="6.2" y1="8.2" x2="10.6" y2="16"/><line x1="17.8" y1="8.2" x2="13.4" y2="16"/></symbol>
+  <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></symbol>
+  <symbol id="i-activity" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></symbol>
+  <symbol id="i-brain" viewBox="0 0 24 24"><path d="M9.5 2A2.5 2.5 0 0 0 7 4.5v.3A3 3 0 0 0 4.5 9a3 3 0 0 0 0 5.5A3 3 0 0 0 7 19.2v.3a2.5 2.5 0 0 0 5 0V4.5A2.5 2.5 0 0 0 9.5 2z"/><path d="M14.5 2A2.5 2.5 0 0 1 17 4.5v.3A3 3 0 0 1 19.5 9a3 3 0 0 1 0 5.5 3 3 0 0 1-2.5 4.7v.3a2.5 2.5 0 0 1-5 0"/></symbol>
+  <symbol id="i-cap" viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+  <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+  <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 2h6"/><path d="M10 2v7L4.5 19a2 2 0 0 0 1.8 3h11.4a2 2 0 0 0 1.8-3L14 9V2"/><line x1="7" y1="15" x2="17" y2="15"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></symbol>
+  <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.2 13.9 7 23 12 20 17 23 15.8 13.9"/></symbol>
+  <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4a2 2 0 0 1-2-2V5h4"/><path d="M18 9h2a2 2 0 0 0 2-2V5h-4"/><path d="M6 3h12v6a6 6 0 0 1-12 0z"/><path d="M12 15v4"/><path d="M8 22h8"/><path d="M9 19h6v3H9z"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><polygon points="12 2 15.1 8.3 22 9.3 17 14.1 18.2 21 12 17.8 5.8 21 7 14.1 2 9.3 8.9 8.3 12 2"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><polyline points="9 15 11 17 15 13"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9"/><path d="M16 3.1a4 4 0 0 1 0 7.8"/></symbol>
+  <symbol id="i-tool" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15 15 0 0 1 4 10 15 15 0 0 1-4 10 15 15 0 0 1-4-10 15 15 0 0 1 4-10z"/></symbol>
+  <symbol id="i-layers" viewBox="0 0 24 24"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22 6 12 13 2 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></symbol>
+  <symbol id="i-github" viewBox="0 0 16 16"><path d="M8 0a8 8 0 0 0-2.5 15.6c.4 0 .5-.2.5-.4v-1.5c-2.2.5-2.7-1-2.7-1-.4-.9-.9-1.2-.9-1.2-.7-.5.1-.5.1-.5.8.1 1.2.8 1.2.8.7 1.3 1.9.9 2.3.7.1-.5.3-.9.5-1.1-1.8-.2-3.6-.9-3.6-4 0-.9.3-1.6.8-2.1-.1-.2-.4-1 .1-2.1 0 0 .7-.2 2.2.8a7.5 7.5 0 0 1 4 0c1.5-1 2.2-.8 2.2-.8.4 1.1.2 1.9.1 2.1.5.6.8 1.3.8 2.1 0 3.1-1.9 3.7-3.6 3.9.3.3.5.8.5 1.5v2.2c0 .2.1.5.6.4A8 8 0 0 0 8 0z"/></symbol>
+  <symbol id="i-linkedin" viewBox="0 0 16 16"><path d="M0 1.1C0 .5.5 0 1.2 0h13.6c.7 0 1.2.5 1.2 1.1v13.8c0 .6-.5 1.1-1.2 1.1H1.2C.5 16 0 15.5 0 14.9zM4.9 13.4V6.2H2.5v7.2zM3.7 5.2c.8 0 1.4-.6 1.4-1.3S4.5 2.6 3.7 2.6s-1.4.6-1.4 1.3.6 1.3 1.4 1.3zm4.9 8.2v-4c0-.2 0-.4.1-.6.2-.4.6-.9 1.3-.9.9 0 1.3.7 1.3 1.7v3.8h2.4V9.3c0-2.2-1.2-3.2-2.7-3.2-1.3 0-1.8.7-2.2 1.2V6.2H6.4v7.2z"/></symbol>
+</svg>
+
+<header class="topbar">
+  <div class="container">
+    <a class="brand" href="#home">
+      <span class="avatar">MI<img src="photo.jpg" alt="" onerror="this.remove()"></span>
+      Mahzabin Ishrat
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><svg class="i"><use href="#i-menu"/></svg><span class="sr-only">Menu</span></button>
+    <nav aria-label="Main">
+      <ul class="menu" id="menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#research">Research</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ===================== HOME ===================== -->
+<section class="page" id="page-home" data-title="Home">
+  <div class="hero">
+    <div class="container">
+      <div>
+        <p class="hello">Hello, I'm</p>
+        <h1>Mahzabin Ishrat</h1>
+        <p class="role">Electrical and Electronic Engineer working on renewable energy, semiconductor devices, power systems and machine learning.</p>
+        <div class="btns">
+          <a class="btn btn-amber" href="cv.pdf" download><svg class="i"><use href="#i-download"/></svg>Download CV</a>
+          <a class="btn btn-ghost" href="#research"><svg class="i"><use href="#i-flask"/></svg>See my research</a>
+          <a class="btn btn-ghost" href="#contact"><svg class="i"><use href="#i-mail"/></svg>Get in touch</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <div class="avatar">MI<img src="photo.jpg" alt="Photo of Mahzabin Ishrat" onerror="this.remove()"></div>
+        <div class="tag"><svg class="i"><use href="#i-cap"/></svg>BSc EEE, IUT</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="block">
+      <div class="about">
+        <div class="card">
+          <h2>About me</h2>
+          <p>I'm an Electrical and Electronic Engineering graduate from the Islamic University of Technology (IUT), Bangladesh, finishing in the top 10% of my department.</p>
+          <p>I am interested in renewable energy, power systems, communication and machine learning, and I'm looking for a Master's programme where I can build on these areas.</p>
+        </div>
+        <div class="card" style="padding:1.75rem">
+          <ul class="contact-mini">
+            <li><span class="ico blue"><svg class="i"><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:mahzabinishrat@iut-dhaka.edu">mahzabinishrat@iut-dhaka.edu</a></div></li>
+            <li><span class="ico navy"><svg class="i fill"><use href="#i-github"/></svg></span><div><small>GitHub</small><a href="https://github.com/Mahzabin07">Mahzabin07</a></div></li>
+            <li><span class="ico blue"><svg class="i fill"><use href="#i-linkedin"/></svg></span><div><small>LinkedIn</small><a href="https://www.linkedin.com/in/mahzabin-ishrat-746896423/">Mahzabin Ishrat</a></div></li>
+            <li><span class="ico amber"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Location</small><span>Dhaka, Bangladesh</span></div></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="card stats">
+        <div class="stat"><b>3.88 / 4.00</b><span>CGPA</span></div>
+        <div class="stat"><b>Top 10%</b><span>of my department</span></div>
+        <div class="stat"><b>8.0</b><span>IELTS band score</span></div>
+        <div class="stat"><b>8</b><span>open-source projects</span></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><div><h2>Research interests</h2><p>The areas I want to work on during my Master's.</p></div></div>
+      <div class="grid g4">
+        <div class="card interest"><span class="ico amber"><svg class="i"><use href="#i-zap"/></svg></span><h3>Renewable energy &amp; smart grids</h3><p>Microgrids, power-system operation and the integration of renewable sources.</p></div>
+        <div class="card interest"><span class="ico teal"><svg class="i"><use href="#i-shield"/></svg></span><h3>Power-system security</h3><p>Detecting false data and cyber-attacks in grid measurements.</p></div>
+        <div class="card interest"><span class="ico blue"><svg class="i"><use href="#i-brain"/></svg></span><h3>AI &amp; data science</h3><p>Graph neural networks and machine learning for engineering systems.</p></div>
+        <div class="card interest"><span class="ico navy"><svg class="i"><use href="#i-wifi"/></svg></span><h3>Communication &amp; DSP</h3><p>Wireless networks, 5G system-level simulation and signal processing.</p></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><div><h2>Latest updates</h2></div></div>
+      <ul class="card news">
+        <li><time>2026</time><span>Applying for Master's programmes in Europe.</span></li>
+        <li><time>Oct 2026</time><span>Completed my BSc in Electrical and Electronic Engineering at IUT with a CGPA of 3.88 / 4.00.</span></li>
+        <li><time>Oct 2026</time><span>Finished industrial training at the BPDB Ghorashal power station training centre.</span></li>
+        <li><time>2026</time><span>Started research on <a href="#research">graph neural networks for intrusion detection in microgrids</a>.</span></li>
+        <li><time>2026</time><span>Began a study comparing GPT and Claude with human annotators on Bangla dialect named-entity recognition.</span></li>
+        <li><time>Oct 2025</time><span>Completed industrial training at the Bangladesh Atomic Energy Commission.</span></li>
+      </ul>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><div><h2>Explore</h2></div></div>
+      <div class="grid g3 explore">
+        <a class="card" href="#education"><span class="ico blue"><svg class="i"><use href="#i-cap"/></svg></span><div><b>Education</b><small>BSc, HSC and SSC</small></div></a>
+        <a class="card" href="#research"><span class="ico teal"><svg class="i"><use href="#i-flask"/></svg></span><div><b>Research</b><small>Thesis and ongoing work</small></div></a>
+        <a class="card" href="#projects"><span class="ico amber"><svg class="i"><use href="#i-code"/></svg></span><div><b>Projects</b><small>Power, embedded and 5G</small></div></a>
+        <a class="card" href="#experience"><span class="ico navy"><svg class="i"><use href="#i-briefcase"/></svg></span><div><b>Experience</b><small>Training and activities</small></div></a>
+        <a class="card" href="#achievements"><span class="ico amber"><svg class="i"><use href="#i-trophy"/></svg></span><div><b>Achievements</b><small>Scholarships and awards</small></div></a>
+        <a class="card" href="#skills"><span class="ico blue"><svg class="i"><use href="#i-tool"/></svg></span><div><b>Skills</b><small>Tools and languages</small></div></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EDUCATION ===================== -->
+<section class="page" id="page-education" data-title="Education">
+  <div class="banner"><div class="container"><h1>Education</h1></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="timeline">
+        <article class="card tl-item">
+          <div class="tl-top">
+            <h3>BSc in Electrical and Electronic Engineering</h3>
+            <span class="when">2022 – 2026</span>
+          </div>
+          <p class="where"><svg class="i"><use href="#i-pin"/></svg><span><a href="https://www.iutoic-dhaka.edu/">Islamic University of Technology (IUT)</a>, Gazipur, Bangladesh</span></p>
+          <div class="kpis">
+            <span class="kpi"><svg class="i"><use href="#i-star"/></svg>CGPA 3.88 / 4.00</span>
+            <span class="kpi"><svg class="i"><use href="#i-award"/></svg>Top 10% of department</span>
+          </div>
+          <h4 class="sub">Thesis</h4>
+          <p style="margin:0">A Study on Double-Channel Metal-Oxide Based Source-Gated Thin-Film Transistors, supervised by Dr. Mohammad Masum Billah. <a href="#research">Read more</a></p>
+          <h4 class="sub">Key courses</h4>
+          <ul class="chips">
+            <li class="chip">Power Systems</li><li class="chip">Power Electronics</li><li class="chip">Renewable Energy Systems</li><li class="chip">Control Systems</li><li class="chip">Communication Systems</li><li class="chip">Cellular Communication</li><li class="chip">Digital Signal Processing</li><li class="chip">AI &amp; Machine Learning</li><li class="chip">Microcontroller-Based Design</li>
+          </ul>
+        </article>
+
+        <article class="card tl-item amber">
+          <div class="tl-top">
+            <h3>Higher Secondary Certificate (HSC), Science</h3>
+            <span class="when">2021</span>
+          </div>
+          <p class="where"><svg class="i"><use href="#i-pin"/></svg><span>Viqarunnisa Noon School &amp; College, Dhaka</span></p>
+          <div class="kpis"><span class="kpi"><svg class="i"><use href="#i-award"/></svg>Government Talentpool Scholarship</span></div>
+        </article>
+
+        <article class="card tl-item amber">
+          <div class="tl-top">
+            <h3>Secondary School Certificate (SSC), Science</h3>
+            <span class="when">2019</span>
+          </div>
+          <p class="where"><svg class="i"><use href="#i-pin"/></svg><span>Viqarunnisa Noon School &amp; College, Dhaka</span></p>
+          <div class="kpis"><span class="kpi"><svg class="i"><use href="#i-award"/></svg>Government Talentpool Scholarship</span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESEARCH ===================== -->
+<section class="page" id="page-research" data-title="Research">
+  <div class="banner"><div class="container"><h1>Research</h1><p>My current projects and undergraduate thesis.</p></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="grid">
+        <article class="card research">
+          <span class="ico teal"><svg class="i"><use href="#i-network"/></svg></span>
+          <div>
+            <span class="badge">Ongoing</span>
+            <h3>Graph neural networks for intrusion detection in renewable-energy microgrids</h3>
+            <div class="meta"><span><svg class="i"><use href="#i-calendar"/></svg>2026 – present</span></div>
+            <p>Attackers can tamper with the sensor data a microgrid relies on. I treat the microgrid as a graph of buses and lines so that a GNN can learn how measurements normally relate to their neighbours and flag readings that don't fit. I've built a dataset of simulated normal and attack scenarios and am now training and evaluating the model.</p>
+            <ul class="chips"><li class="chip">Graph neural networks</li><li class="chip">PyTorch Geometric</li><li class="chip">Python</li><li class="chip">Microgrid simulation</li><li class="chip">Anomaly detection</li></ul>
+          </div>
+        </article>
+
+        <article class="card research">
+          <span class="ico blue"><svg class="i"><use href="#i-brain"/></svg></span>
+          <div>
+            <span class="badge">Ongoing</span>
+            <h3>How well do LLMs annotate Bangla dialects? A named-entity recognition audit</h3>
+            <div class="meta"><span><svg class="i"><use href="#i-calendar"/></svg>2026 – present</span><span><svg class="i"><use href="#i-users"/></svg>Self-initiated with fellow students, faculty-supervised</span></div>
+            <p>We hand-annotated 200 sentences from five Bangla regional dialects with named-entity tags, then measured how closely zero-shot labels from GPT and Claude match the human ones using Cohen's kappa.</p>
+            <ul class="chips"><li class="chip">NLP</li><li class="chip">Large language models</li><li class="chip">Dataset annotation</li><li class="chip">Cohen's kappa</li><li class="chip">Python</li></ul>
+          </div>
+        </article>
+
+        <article class="card research">
+          <span class="ico amber"><svg class="i"><use href="#i-cpu"/></svg></span>
+          <div>
+            <span class="badge done">Completed</span>
+            <h3>Undergraduate thesis: double-channel metal-oxide source-gated thin-film transistors</h3>
+            <div class="meta"><span><svg class="i"><use href="#i-calendar"/></svg>Sep 2024 – 2026</span><span><svg class="i"><use href="#i-pin"/></svg>Advanced Semiconductor Devices Lab, IUT</span><span><svg class="i"><use href="#i-user"/></svg>Supervisor: Dr. Mohammad Masum Billah</span></div>
+            <p>I designed a double-channel source-gated TFT in Silvaco ATHENA, simulated it in ATLAS and compared it with a single-channel device. The study looked at how the source work function and channel configuration shape the output and transfer characteristics, electric field and carrier concentration, with the data processed in Python.</p>
+            <ul class="chips"><li class="chip">Silvaco TCAD</li><li class="chip">ATHENA</li><li class="chip">ATLAS</li><li class="chip">Device simulation</li><li class="chip">Python</li></ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== PROJECTS ===================== -->
+<section class="page" id="page-projects" data-title="Projects">
+  <div class="banner"><div class="container"><h1>Projects</h1><p>Course and personal projects, all with code on GitHub.</p></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="block-head">
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button type="button" data-filter="all" aria-pressed="true">All</button>
+          <button type="button" data-filter="power" aria-pressed="false">Power &amp; energy</button>
+          <button type="button" data-filter="embedded" aria-pressed="false">Embedded &amp; digital</button>
+          <button type="button" data-filter="comms" aria-pressed="false">Communication &amp; DSP</button>
+        </div>
+        <a class="btn btn-outline" href="https://github.com/Mahzabin07"><svg class="i fill"><use href="#i-github"/></svg>All repositories</a>
+      </div>
+      <div class="grid g3">
+        <article class="card project power" data-area="power">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico amber"><svg class="i"><use href="#i-zap"/></svg></span><span class="yr">2025</span></div>
+            <h3>Economic and emission load dispatch</h3>
+            <p>Scheduled a six-generator, 900 MW thermal plant to balance fuel cost against emissions. The result: 15% lower emissions for just 0.26% more cost.</p>
+            <div class="foot"><ul class="chips"><li class="chip">MATLAB</li><li class="chip">Optimisation</li></ul><a href="https://github.com/Mahzabin07/Economic-Emission-Dispatch-MATLAB"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project comms" data-area="comms">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico teal"><svg class="i"><use href="#i-wifi"/></svg></span><span class="yr"></span></div>
+            <h3>5G network interference study</h3>
+            <p>Simulated a randomly deployed 5G network to see how a larger interference region affects user throughput, SINR and block error rate.</p>
+            <div class="foot"><ul class="chips"><li class="chip">Vienna 5G</li><li class="chip">MATLAB</li></ul><a href="https://github.com/Mahzabin07/Vienna-5G-Interference-Region-PPP"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project embedded" data-area="embedded">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico blue"><svg class="i"><use href="#i-activity"/></svg></span><span class="yr">2026</span></div>
+            <h3>Pulse width and frequency meter</h3>
+            <p>An 8051 microcontroller meter, written in Assembly, that measures the frequency and duty cycle of PWM signals and shows them on an LCD.</p>
+            <div class="foot"><ul class="chips"><li class="chip">8051 Assembly</li><li class="chip">Proteus</li></ul><a href="https://github.com/Mahzabin07/8051-Pulse-Width-Frequency-Meter"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project power" data-area="power embedded">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico amber"><svg class="i"><use href="#i-cpu"/></svg></span><span class="yr">2025</span></div>
+            <h3>Smart home automation</h3>
+            <p>Motion- and light-sensing lighting, security and temperature-based fan control on Arduino, designed to save energy.</p>
+            <div class="foot"><ul class="chips"><li class="chip">Arduino</li><li class="chip">C++</li></ul><a href="https://github.com/Mahzabin07/Smart-Home-Automation-Design"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project embedded" data-area="embedded">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico blue"><svg class="i"><use href="#i-layers"/></svg></span><span class="yr">2024</span></div>
+            <h3>6-bit SAP-1 computer</h3>
+            <p>A working computer built from logic ICs, with its own ALU, registers, RAM and control unit, running a five-instruction set.</p>
+            <div class="foot"><ul class="chips"><li class="chip">Digital logic</li><li class="chip">Proteus</li></ul><a href="https://github.com/Mahzabin07/6-bit-SAP-1-Computer"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project embedded" data-area="embedded">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico blue"><svg class="i"><use href="#i-code"/></svg></span><span class="yr"></span></div>
+            <h3>Retro-Logic Tic-Tac-Toe</h3>
+            <p>A handheld Tic-Tac-Toe game on an 8051 microcontroller, with two-player and player-vs-AI modes, keypad input and an LCD.</p>
+            <div class="foot"><ul class="chips"><li class="chip">8051 Assembly</li></ul><a href="https://github.com/Mahzabin07/Retro-Logic-Tic-Tac-Toe"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project comms" data-area="comms">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico teal"><svg class="i"><use href="#i-activity"/></svg></span><span class="yr"></span></div>
+            <h3>Convolution visualizer</h3>
+            <p>An interactive app that shows step by step how a signal convolves with an impulse response, in discrete and continuous time.</p>
+            <div class="foot"><ul class="chips"><li class="chip">MATLAB App Designer</li></ul><a href="https://github.com/Mahzabin07/Convolution-Visualizer"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+
+        <article class="card project power" data-area="power">
+          <div class="top"></div>
+          <div class="body">
+            <div class="head"><span class="ico amber"><svg class="i"><use href="#i-layers"/></svg></span><span class="yr">2023</span></div>
+            <h3>Residential building wiring design</h3>
+            <p>Complete electrical design for a 12-unit residential building, from load calculations and cable sizing to lightning protection.</p>
+            <div class="foot"><ul class="chips"><li class="chip">AutoCAD</li></ul><a href="https://github.com/Mahzabin07/Residential-Building-Electrical-Wiring"><svg class="i fill"><use href="#i-github"/></svg>Code</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section class="page" id="page-experience" data-title="Experience">
+  <div class="banner"><div class="container"><h1>Experience</h1><p>Industrial training and leadership outside the classroom.</p></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="block-head"><div><h2>Industrial training</h2></div></div>
+      <div class="timeline">
+        <article class="card tl-item">
+          <div class="tl-top"><h3>Bangladesh Power Development Board (BPDB)</h3><span class="when">Oct 2026</span></div>
+          <p class="where"><svg class="i"><use href="#i-pin"/></svg><span>Ghorashal Training Center, Ghorashal</span></p>
+          <p>Learned how a thermal power station runs, from gas turbines and heat-recovery steam generators to water treatment, and saw substation operation, transformer testing, protection and distributed control systems up close.</p>
+        </article>
+        <article class="card tl-item">
+          <div class="tl-top"><h3>Bangladesh Atomic Energy Commission (BAEC)</h3><span class="when">Oct 2025</span></div>
+          <p class="where"><svg class="i"><use href="#i-pin"/></svg><span>Savar</span></p>
+          <p>Toured the microelectronics and solar cell research labs, and learned how medical and industrial electronic equipment is operated and calibrated.</p>
+        </article>
+      </div>
+    </div>
+
+    <div class="block">
+      <div class="block-head"><div><h2>Leadership and activities</h2></div></div>
+      <div class="grid g3">
+        <article class="card award"><span class="ico blue"><svg class="i"><use href="#i-cpu"/></svg></span><div><h3>IUT Robotics Society</h3><p>Events and creative team member. Co-organised robotics workshops and the ESSONANCE 2023 Soccer Bot event, and built Arduino soccer robots.</p><span class="yr">2023 – 2025</span></div></article>
+        <article class="card award"><span class="ico amber"><svg class="i"><use href="#i-globe"/></svg></span><div><h3>Project Altair</h3><p>Junior executive, creative subteam. Built the visual brand for a top-20 team at the International Rover Challenge.</p><span class="yr">2024 – 2025</span></div></article>
+        <article class="card award"><span class="ico teal"><svg class="i"><use href="#i-users"/></svg></span><div><h3>IEEE IUT Student Branch</h3><p>Logistics team member. Handled resources, registration and on-site operations for technical workshops and seminars.</p></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+<section class="page" id="page-achievements" data-title="Achievements">
+  <div class="banner"><div class="container"><h1>Achievements</h1><p>Scholarships, awards and certificates.</p></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="block-head"><div><h2>Scholarships and awards</h2></div></div>
+      <div class="grid g2">
+        <article class="card award"><span class="ico amber"><svg class="i"><use href="#i-star"/></svg></span><div><h3>Top 10% of the department</h3><p>Department of Electrical and Electronic Engineering, IUT, with a CGPA of 3.88 / 4.00.</p><span class="yr">2026</span></div></article>
+        <article class="card award"><span class="ico blue"><svg class="i"><use href="#i-trophy"/></svg></span><div><h3>2nd place, Line Follower Robot (LFR) competition</h3><p>IUT Robotics Society.</p><span class="yr">2022</span></div></article>
+        <article class="card award"><span class="ico teal"><svg class="i"><use href="#i-trophy"/></svg></span><div><h3>2nd runner-up, Project Showcasing</h3><p>Intra-IUT Robotics Competition.</p></div></article>
+        <article class="card award"><span class="ico amber"><svg class="i"><use href="#i-award"/></svg></span><div><h3>Government Talentpool Scholarship, HSC</h3><p>Awarded by the Government of Bangladesh for Higher Secondary Certificate results.</p><span class="yr">2021</span></div></article>
+        <article class="card award"><span class="ico amber"><svg class="i"><use href="#i-award"/></svg></span><div><h3>Government Talentpool Scholarship, SSC</h3><p>Awarded by the Government of Bangladesh for Secondary School Certificate results.</p><span class="yr">2019</span></div></article>
+      </div>
+    </div>
+    <div class="block">
+      <div class="block-head"><div><h2>Certificates</h2></div></div>
+      <div class="grid g2">
+        <article class="card award"><span class="ico navy"><svg class="i"><use href="#i-file"/></svg></span><div><h3>Industrial training certificate</h3><p>Bangladesh Power Development Board, Ghorashal Training Center.</p><span class="yr">2026</span></div></article>
+        <article class="card award"><span class="ico navy"><svg class="i"><use href="#i-file"/></svg></span><div><h3>Industrial training certificate</h3><p>Bangladesh Atomic Energy Commission, Savar.</p><span class="yr">2025</span></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== SKILLS ===================== -->
+<section class="page" id="page-skills" data-title="Skills">
+  <div class="banner"><div class="container"><h1>Skills</h1><p>Tools and languages I use in research and projects.</p></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="grid g3">
+        <div class="card skill"><div class="h"><span class="ico blue"><svg class="i"><use href="#i-code"/></svg></span><h3>Programming &amp; data</h3></div><ul class="chips"><li class="chip">Python</li><li class="chip">PyTorch Geometric</li><li class="chip">MATLAB</li><li class="chip">App Designer</li><li class="chip">C</li><li class="chip">SQL</li><li class="chip">Power BI</li><li class="chip">Excel</li></ul></div>
+        <div class="card skill"><div class="h"><span class="ico amber"><svg class="i"><use href="#i-zap"/></svg></span><h3>Power &amp; electrical</h3></div><ul class="chips"><li class="chip">Economic dispatch</li><li class="chip">Wiring design</li><li class="chip">AutoCAD</li><li class="chip">Power conversion</li><li class="chip">Building services</li></ul></div>
+        <div class="card skill"><div class="h"><span class="ico teal"><svg class="i"><use href="#i-wifi"/></svg></span><h3>Communication &amp; signals</h3></div><ul class="chips"><li class="chip">Vienna 5G Simulator</li><li class="chip">NYUSIM</li><li class="chip">Cambium LINKPlanner</li><li class="chip">Link planning</li><li class="chip">Channel modelling</li></ul></div>
+        <div class="card skill"><div class="h"><span class="ico navy"><svg class="i"><use href="#i-layers"/></svg></span><h3>Simulation &amp; EDA</h3></div><ul class="chips"><li class="chip">Silvaco TCAD</li><li class="chip">Cadence Virtuoso</li><li class="chip">Proteus</li><li class="chip">PSpice</li></ul></div>
+        <div class="card skill"><div class="h"><span class="ico blue"><svg class="i"><use href="#i-cpu"/></svg></span><h3>Embedded &amp; digital</h3></div><ul class="chips"><li class="chip">8051 / 8086 Assembly</li><li class="chip">Arduino</li><li class="chip">Bluetooth HC-05</li><li class="chip">LCD &amp; keypad</li><li class="chip">PWM &amp; relays</li><li class="chip">PCB design</li></ul></div>
+        <div class="card skill"><div class="h"><span class="ico amber"><svg class="i"><use href="#i-tool"/></svg></span><h3>Tools &amp; design</h3></div><ul class="chips"><li class="chip">Git &amp; GitHub</li><li class="chip">Microsoft Office</li><li class="chip">Illustrator</li><li class="chip">Photoshop</li><li class="chip">Canva</li></ul></div>
+      </div>
+    </div>
+    <div class="block">
+      <div class="block-head"><div><h2>Languages</h2></div></div>
+      <div class="grid g2">
+        <div class="card lang">
+          <div><div class="row">English<span>IELTS 8.0, CEFR C1–C2</span></div><div class="bar"><i style="width:92%"></i></div></div>
+          <div><div class="row">Bengali<span>Native</span></div><div class="bar"><i style="width:100%"></i></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CONTACT ===================== -->
+<section class="page" id="page-contact" data-title="Contact">
+  <div class="banner"><div class="container"><h1>Contact</h1><p>I'd be glad to hear about Master's and research opportunities.</p></div></div>
+  <div class="container">
+    <div class="block">
+      <div class="grid g2">
+        <a class="card contact-card" href="mailto:mahzabinishrat@iut-dhaka.edu"><span class="ico blue"><svg class="i"><use href="#i-mail"/></svg></span><div><small>Email</small><b>mahzabinishrat@iut-dhaka.edu</b></div></a>
+        <a class="card contact-card" href="https://www.linkedin.com/in/mahzabin-ishrat-746896423/"><span class="ico blue"><svg class="i fill"><use href="#i-linkedin"/></svg></span><div><small>LinkedIn</small><b>Mahzabin Ishrat</b></div></a>
+        <a class="card contact-card" href="https://github.com/Mahzabin07"><span class="ico navy"><svg class="i fill"><use href="#i-github"/></svg></span><div><small>GitHub</small><b>github.com/Mahzabin07</b></div></a>
+        <div class="card contact-card"><span class="ico amber"><svg class="i"><use href="#i-pin"/></svg></span><div><small>Location</small><b>Dhaka, Bangladesh</b></div></div>
+      </div>
+    </div>
+    <div class="block">
+      <div class="block-head"><div><h2>References</h2></div></div>
+      <div class="grid g2">
+        <div class="card ref"><h3>Dr. Mohammad Masum Billah</h3><p>Assistant Professor, Islamic University of Technology</p><p>Thesis supervisor</p></div>
+        <div class="card ref"><h3>Dr. Mohammad Tawhid Kawser</h3><p>Professor, Islamic University of Technology</p><p>Course lecturer</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <span>© 2026 Mahzabin Ishrat</span>
+    <span class="social"><a href="mailto:mahzabinishrat@iut-dhaka.edu">Email</a><a href="https://github.com/Mahzabin07">GitHub</a><a href="https://www.linkedin.com/in/mahzabin-ishrat-746896423/">LinkedIn</a></span>
+  </div>
+</footer>
+
+<script>
+  // Simple page switching: each top-level section is a "page" shown by the URL hash (#home, #projects, ...)
+  (function () {
+    var pages = Array.prototype.slice.call(document.querySelectorAll('.page'));
+    var links = document.querySelectorAll('.menu a');
+    var menu = document.getElementById('menu');
+    var btn = document.querySelector('.menu-btn');
+
+    function show() {
+      var id = location.hash.slice(1) || 'home';
+      var target = document.getElementById('page-' + id);
+      if (!target) { id = 'home'; target = document.getElementById('page-home'); }
+      pages.forEach(function (p) { p.hidden = p !== target; });
+      links.forEach(function (a) {
+        if (a.getAttribute('href') === '#' + id) a.setAttribute('aria-current', 'page');
+        else a.removeAttribute('aria-current');
+      });
+      document.title = (id === 'home' ? '' : target.dataset.title + ' | ') + 'Mahzabin Ishrat';
+      menu.classList.remove('open');
+      btn.setAttribute('aria-expanded', 'false');
+      window.scrollTo(0, 0);
+    }
+    window.addEventListener('hashchange', show);
+    show();
+
+    btn.addEventListener('click', function () {
+      var open = menu.classList.toggle('open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  })();
+
+  // Project filters
+  (function () {
+    var buttons = document.querySelectorAll('.filters button');
+    var cards = document.querySelectorAll('.project');
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var f = b.dataset.filter;
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        cards.forEach(function (c) {
+          c.hidden = !(f === 'all' || c.dataset.area.split(' ').indexOf(f) !== -1);
+        });
+      });
+    });
+  })();
+</script>
+</body>
+</html>
